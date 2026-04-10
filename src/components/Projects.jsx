@@ -20,7 +20,7 @@ const projects = [
     fullDesc: "Built an admin dashboard using React for managing users and services. Focused on reusable components, clean UI design, and efficient data handling.",
     tech: ["React", "Bootstrap", "JavaScript"],
     img: project2,
-    live: "#",
+    live: "https://www.trukmitra.com/admin/dashboard",
   },
   {
     title: "Pet Care Website",
@@ -28,7 +28,7 @@ const projects = [
     fullDesc: "Designed and customized a WordPress website for pet care services including grooming and clinics. Ensured clean layout, responsiveness, and user-friendly navigation.",
     tech: ["WordPress", "UI Design", "Javascript", "Jquery"],
     img: project3,
-    live: "#",
+    live: "https://www.themeshopy.com/advance-pet-care-pro/",
   },
   {
     title: "Regional Grand Lodge Website",
