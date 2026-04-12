@@ -16,8 +16,24 @@ const Experience = () => {
             </h5>
             <p className="text-muted">Jul 2025 – Feb 2026</p>
             <ul>
-              <li>Developed responsive websites using HTML, CSS, Bootstrap</li>
-              <li>Designed UI screens in Figma</li>
+              <li>Developed responsive and mobile-friendly websites using HTML, CSS, Bootstrap, and JavaScript</li>
+              <li>Designed modern UI screens and prototypes using Figma</li>
+              <li>Optimized website performance and loading speed</li>
+               <li>Assisted in graphic design using tools like Photoshop, CoralDraw and Canva</li>
+            </ul>
+          </div>
+        </div>
+
+        {/* Item 2 - Freelance */}
+        <div className="timeline-item" data-aos="fade-up">
+          <div className="card p-4 shadow-lg border-0">
+            <h5 className="fw-bold text-primary">
+              Freelance UI Developer
+            </h5>
+            <p className="text-muted">2024 – 2025</p>
+            <ul>
+              <li>Developed responsive web UI for multiple clients using HTML, CSS, Bootstrap</li>
+              <li>Optimized website performance and ensured mobile responsiveness</li>
             </ul>
           </div>
         </div>
@@ -30,8 +46,9 @@ const Experience = () => {
             </h5>
             <p className="text-muted">Jul 2023 – Apr 2024</p>
             <ul>
-              <li>Built responsive websites and improved UI consistency</li>
-              <li>Worked on cross-browser compatibility</li>
+              <li>Built responsive web pages using HTML, CSS, Bootstrap, and JavaScript</li>
+              <li>Fixed UI bugs and improved existing design components</li>
+              <li>Worked on cross-browser compatibility and device responsiveness</li>
             </ul>
           </div>
         </div>
@@ -44,8 +61,10 @@ const Experience = () => {
             </h5>
             <p className="text-muted">Oct 2022 – May 2023</p>
             <ul>
-              <li>Developed frontend layouts and fixed UI issues</li>
-              <li>Improved page structure and performance</li>
+              <li>Developed frontend layouts and reusable UI components</li>
+              <li>Worked with JavaScript and jQuery for dynamic functionality</li>
+              <li>Improved website performance and page load speed</li>
+              <li>Ensured responsive design across mobile, tablet, and desktop</li>
             </ul>
           </div>
         </div>
@@ -58,7 +77,11 @@ const Experience = () => {
             </h5>
             <p className="text-muted">Aug 2021 – Jun 2022</p>
             <ul>
-              <li>Designed website layouts using Bootstrap & JavaScript</li>
+              <li>Designed and developed website layouts using HTML, CSS, Bootstrap, and JavaScript</li>
+              <li>Created visually appealing UI designs aligned with client requirements</li>
+              <li>Worked on responsive design and mobile-first approach</li>
+              <li>Modified and improved existing website designs</li>
+              <li>Assisted in graphic design using tools like Photoshop</li>
             </ul>
           </div>
         </div>
