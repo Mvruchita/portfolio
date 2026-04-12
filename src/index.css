@@ -120,9 +120,9 @@ h2 {
   content: "";
   position: absolute;
   left: 0;
-  bottom: -6px;
+  bottom: 0px;
   width: 0%;
-  height: 2px;
+  height: 1px;
   background: #38bdf8;
   transition: 0.3s;
 }
@@ -357,4 +357,6 @@ h2 {
   margin: 2px;
   border-radius: 5px;
 }
-
+.navbar-toggler-icon {
+  filter: invert(1);
+}

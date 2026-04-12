@@ -4,17 +4,14 @@ const About = () => {
 
       <div className="row align-items-center">
 
-        <div className="col-md-12" data-aos="fade-right">
+        <div className="col-md-12" data-aos="zoom-in">
 
           <h2 className="fw-bold mb-3">About Me</h2>
 
           {/* 🔥 Brief Intro */}
           <p className="text-muted">
             Frontend Web Developer with 4+ years of experience in building responsive, user-friendly, and scalable web applications using HTML, CSS, JavaScript, Bootstrap, and jQuery. 
-
-Skilled in UI development, performance optimization, and cross-browser compatibility. Experienced in transforming Figma designs into fully functional web interfaces with clean and maintainable code.
-
-
+            Skilled in UI development, performance optimization, and cross-browser compatibility. Experienced in transforming Figma designs into fully functional web interfaces with clean and maintainable code.
           </p>
 
           <p className="text-muted">

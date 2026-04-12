@@ -8,7 +8,7 @@ const Internship = () => {
 
       <div className="timeline">
 
-        <div className="timeline-item" data-aos="fade-right">
+        <div className="timeline-item" data-aos="fade-bottom">
           <div className="card p-4 shadow-lg border-0">
             <h5 className="fw-bold text-success">
               Web Designer Intern – Arena ITech Pvt. Ltd

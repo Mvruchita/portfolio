@@ -9,7 +9,7 @@ const Experience = () => {
       <div className="timeline">
 
         {/* Item 1 */}
-        <div className="timeline-item" data-aos="fade-right">
+        <div className="timeline-item" data-aos="fade-up">
           <div className="card p-4 shadow-lg border-0">
             <h5 className="fw-bold text-primary">
               UI/UX Developer – Truk Mitra Pvt. Ltd
@@ -23,7 +23,7 @@ const Experience = () => {
         </div>
 
         {/* Item 2 */}
-        <div className="timeline-item" data-aos="fade-left">
+        <div className="timeline-item" data-aos="fade-up">
           <div className="card p-4 shadow-lg border-0">
             <h5 className="fw-bold text-primary">
               Frontend Developer – Shah Overseas
@@ -37,7 +37,7 @@ const Experience = () => {
         </div>
 
         {/* Item 3 */}
-        <div className="timeline-item" data-aos="fade-right">
+        <div className="timeline-item" data-aos="fade-up">
           <div className="card p-4 shadow-lg border-0">
             <h5 className="fw-bold text-primary">
               Frontend Developer – Vowel Web
@@ -51,7 +51,7 @@ const Experience = () => {
         </div>
 
         {/* Item 4 */}
-        <div className="timeline-item" data-aos="fade-left">
+        <div className="timeline-item" data-aos="fade-up">
           <div className="card p-4 shadow-lg border-0">
             <h5 className="fw-bold text-primary">
               Web Designer – Promarc Software Pvt. Ltd
